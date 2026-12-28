@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, natural film look. A static wide shot from across the garden of the long wooden veranda (engawa) of an old Japanese house in late-afternoon light, open tatami room behind it. Two ordinary Japanese zabuton lie side by side on the boards: large, thin, flat square cushions of plain faded indigo cotton, each one wide enough for an adult to sit on cross-legged, more than twice as wide as the cat. a small slim orange tabby cat with a white chest, white paws and a thin red collar, small in the frame, sits on the left zabuton and takes up only a small part of it; the right zabuton is empty. For a long moment the cat only looks at the empty zabuton. Then it stands up, steps off and walks out of frame to the left, leaving the veranda completely empty. The camera stays completely static.
+
+overall_soundscape: Loud summer cicadas, light paw steps on wood.
+
+non_diegetic_music: N/A

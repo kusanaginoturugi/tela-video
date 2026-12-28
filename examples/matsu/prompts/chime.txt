@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, natural film look. A static close-up of a single small round glass wind chime hanging from dark wooden eaves against a pale evening sky, its paper strip fluttering in the breeze. The breeze dies, the paper strip slows down and hangs completely still. No animals, no people.
+
+overall_soundscape: A glass wind chime rings clearly, slower and slower, then stops. Silence.
+
+non_diegetic_music: N/A

@@ -1,0 +1,7 @@
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, natural film look. The empty veranda with two flat indigo zabuton cushions. The daylight fades to deep blue night. Inside the dark tatami room a paper floor lantern lights up with a warm glow that spills onto the boards. The two zabuton slowly sink: the right one is left with a wide, shallow hollow in the middle as if an adult had just been sitting on it, the left one with a small round hollow as if a cat had been curled up there. Nobody is there. The camera stays completely static.
+
+overall_soundscape: A glass wind chime rings once, clearly. Quiet night insects.
+
+non_diegetic_music: N/A

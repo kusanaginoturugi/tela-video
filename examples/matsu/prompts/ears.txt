@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, natural film look. Blue dusk. A static extreme close-up filling the frame with the back of the head and the two ears of an orange tabby cat with a thin red collar. The background is only dark, completely blurred foliage and one soft warm point of lantern light, empty and motionless. The cat stays still for a while. Then one ear turns, then both ears swivel forward and the head lifts slightly. The camera stays completely static.
+
+overall_soundscape: Quiet dusk. Slow hollow wooden clacks on stone, one by one, evenly spaced, growing closer and louder.
+
+non_diegetic_music: N/A

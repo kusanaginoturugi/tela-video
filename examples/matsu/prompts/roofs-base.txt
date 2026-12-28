@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, natural film look. Golden late-afternoon light. A static high-angle wide shot from a tall tower, looking obliquely down over many old Japanese tiled rooftops of different heights, with one narrow stone-paved lane running away between the houses from the bottom of the frame into the distance. A small orange tabby cat, seen from behind and above, tiny in the frame but clearly a cat with four legs and a raised tail, runs along the sunlit lane away from the camera, casting a very long shadow across the paving, passing through bands of light and shade. The camera stays completely static.
+
+overall_soundscape: Wind high above the roofs, distant crows.
+
+non_diegetic_music: N/A

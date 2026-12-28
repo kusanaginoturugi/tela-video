@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, natural film look. Golden late-afternoon light, wide composition with strong negative space. a small slim orange tabby cat with a white chest, white paws and a thin red collar sprints at full gallop from left to right, always staying in the left third of the frame, small, near the left edge; the right two thirds of the frame are empty lane and old dark wooden house walls rushing toward it. The camera is mounted low on a fast vehicle racing alongside, handheld shake, long exposure: the walls and paving are streaked into horizontal motion blur, and dark out-of-focus wooden posts in the near foreground whip across the frame. The cat's body stretches and contracts in long bounds, paws off the ground.
+
+overall_soundscape: Rapid galloping paw beats, rushing air.
+
+non_diegetic_music: N/A

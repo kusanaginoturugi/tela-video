@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, natural film look. A static close-up of the face of a small slim orange tabby cat with a white chest and a thin red collar, at the top of stone steps in low golden light. It has just stopped, breathing lightly. It suddenly holds completely still, ears up, eyes wide, listening to something off-screen.
+
+overall_soundscape: Near silence, a faint breeze.
+
+non_diegetic_music: N/A

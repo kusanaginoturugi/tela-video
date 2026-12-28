@@ -1,0 +1,8 @@
+out/
+*.part
+__pycache__/
+examples/*/takes/
+examples/*/work/
+examples/*/sound/src/
+examples/*/*.mp4
+examples/*/takes-*/

@@ -1,0 +1,5 @@
+integrated_multimodal_description: [Shot 1] Live-action, cinematic, natural film look. Golden late-afternoon light. An extreme close-up at ground level of the legs of a pale orange ginger cat with pure white paws, light orange fur without any black markings, running fast over dry stone paving. The camera tracks fast alongside, strong motion blur in the background.
+
+overall_soundscape: Fast light paw steps on stone.
+
+non_diegetic_music: N/A
