@@ -12,6 +12,22 @@ LLM（Claude Code など）に任せるなら、このフォルダで起動し�
 ./gen.sh prompts/cat.txt      # 2.3 秒のテスト動画 → out/cat-42.mp4
 ```
 
+## 全体の流れ
+
+```mermaid
+flowchart TD
+  A["check.sh<br>GPU・ドライバ・容量<br>を調べる"] --> B{NG はある?}
+  B -- ある --> C[直す] --> A
+  B -- ない --> D["setup.sh<br>本体と重みを取得<br>ハッシュを照合"]
+  D --> E["gen.sh<br>テスト動画を 1 本"]
+  E --> F{映像と音は出た?}
+  F -- 出ない --> G["AGENTS.md の<br>「はまった所」<br>を見る"] --> E
+  F -- 出た --> H["自分のプロンプトで<br>作る"]
+  F -- 出た --> I["作例「松」を<br>作り直す"]
+```
+
+「松」の作り方の図は [examples/matsu](examples/matsu) にある。
+
 ## 必要なもの
 
 - Linux x86_64、NVIDIA RTX 30/40/50 系、CUDA 12.8 以上に対応したドライバ
