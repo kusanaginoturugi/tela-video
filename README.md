@@ -57,9 +57,11 @@ ffmpeg -i x4.mp4 -vf 'scale=1944:1080:flags=lanczos,crop=1920:1080' out.mp4
 
 [examples/matsu](examples/matsu)：猫が飼い主を待つ 54 秒の短編「松」。プロンプト、シード、日没の合成、編集、音まで入っていて、作り直せる。
 
-[examples/matsu-ltx](examples/matsu-ltx)：同じ短編を LTX-2.5 で撮り直したもの。H3 と違って、生成した動画を表示できる地域の制限が見当たらない。公開するならこちら。
+[examples/matsu-ltx](examples/matsu-ltx)：同じ短編を LTX-2.5 で撮り直してみた、比較用の試作。導入から撮影まで動くが、作品としては H3 版に届かなかった。何が違ったかを書いてある。
 
-![松（LTX-2.5 版）](examples/matsu-ltx/stills/sheet.jpg)
+LTX-2.5 で撮った試作のカット（H3 の画像ではない）：
+
+![LTX-2.5 で撮った比較用の試作](examples/matsu-ltx/stills/sheet.jpg)
 
 ## 使う前に読むこと
 
