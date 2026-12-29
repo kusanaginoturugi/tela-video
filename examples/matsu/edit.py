@@ -4,20 +4,20 @@ usage: edit.py TAKES_DIR WORK_DIR
 import subprocess, json, pathlib, sys
 T,W=map(lambda p:pathlib.Path(p).resolve(),sys.argv[1:3]); C=W/'cut'; C.mkdir(parents=True,exist_ok=True)
 SH="crop=w=iw*0.93:h=ih*0.93:x='(iw-ow)/2*(1+0.55*sin(n*2.3)+0.4*sin(n*3.7))':y='(ih-oh)/2*(1+0.6*sin(n*2.9+1)+0.35*sin(n*4.3))',scale=864:480"
-CUTS=[('a','veranda',0,209,1,''),
-('b','chime',0,106,1,'colorbalance=rs=.06:bs=-.12:rm=.10:bm=-.14:rh=.06:bh=-.16'),
+CUTS=[('a','veranda',0,209,1,"curves=all='0/0.015 0.1/0.125 0.5/0.52 1/0.98'"),
+('b','chime',0,106,1,'eq=saturation=.8'),
 ('gate','gate',.9,43,1,''),
 ('side','side',.3,30,1.4,''),
-('paw1','paws-a',.5,17,1,SH),
+('paw1','paws-a',.5,17,1,SH+',eq=gamma=1.2'),
 ('bird','roofs',.35,62,1.3,''),
-('paw2','paws-b',.8,12,1,SH),
+('paw2','paws-b',.8,12,1,SH+',eq=gamma=1.2'),
 ('leap','leap',.95,32,1,''),
-('stairs','stairs',.1,56,1.2,''),
+('stairs','stairs',.1,56,1.2,'eq=gamma=1.15'),
 ('d','listen',0,89,1,''),
 ('e','wait-comp',0,336,1,''),
 ('f','ears',0,140,1,'eq=gamma=.78:saturation=.8,colorbalance=bh=-.08:rs=.02'),
 ('blk',None,0,17,1,''),
-('g','home',1.3,144,1,'tpad=stop_mode=clone:stop_duration=2,eq=gamma=1.15,fade=t=in:d=0.5,fade=t=out:st=5.0:d=1')]
+('g','home',2.7,144,.667,'minterpolate=fps=24:mi_mode=blend,tpad=stop_mode=clone:stop_duration=3,eq=gamma=1.3,fade=t=in:d=0.5,fade=t=out:st=5.0:d=1')]
 ps=[];t=0;TL={}
 for i,(n,src,s,fr,sp,vf) in enumerate(CUTS):
     o=C/f'{i+1:02d}.mov'; TL[n]=round(t/24,4); t+=fr

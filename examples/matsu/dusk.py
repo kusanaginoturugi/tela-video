@@ -13,8 +13,8 @@ from scipy import ndimage as nd
 
 ap = argparse.ArgumentParser()
 ap.add_argument('take'); ap.add_argument('out'); ap.add_argument('lights')
-ap.add_argument('--cat', default='165,355,285,480', help='猫を囲む矩形')
-ap.add_argument('--town', default='195,262', help='遠くの町が写っている高さの範囲')
+ap.add_argument('--cat', default='195,355,300,455', help='猫を囲む矩形')
+ap.add_argument('--town', default='195,275', help='遠くの町が写っている高さの範囲')
 ap.add_argument('--seconds', type=float, default=14)
 a = ap.parse_args()
 W, H, FPS = 864, 480, 24

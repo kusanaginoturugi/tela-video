@@ -1,4 +1,4 @@
-integrated_multimodal_description: [Shot 1] Live-action, cinematic, natural film look. A static close-up of a single small round glass wind chime hanging from dark wooden eaves against a pale evening sky, its paper strip fluttering in the breeze. The breeze dies, the paper strip slows down and hangs completely still. No animals, no people.
+integrated_multimodal_description: [Shot 1] Live-action, plain and quiet Japanese feature film shot on 35mm negative film: soft low contrast, slightly lifted blacks, restrained natural colour, neutral clean whites, cool blue-green shadows, deep bluish-green foliage. Humid midsummer afternoon. A static close-up of a single small round glass wind chime hanging from dark wooden eaves in cool shade against a bright, pale milky-white summer sky with a hint of blue, a few deep green leaves at the edge of the frame, its paper strip fluttering in the breeze. The breeze dies, the paper strip slows down and hangs completely still. No animals, no people.
 
 overall_soundscape: A glass wind chime rings clearly, slower and slower, then stops. Silence.
 

@@ -1,6 +1,6 @@
 For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
 
-integrated_multimodal_description: [Shot 1] Live-action, cinematic, natural film look. Golden late-afternoon light. A static high-angle wide shot looking obliquely down over old Japanese tiled rooftops with a narrow stone-paved lane between them. The tiny orange cat sprints at full gallop at very fast speed along the lane away from the camera, all the way to the far end of the lane, growing smaller and smaller until it disappears in the bright distance, its long shadow racing beside it. The camera stays completely static.
+integrated_multimodal_description: [Shot 1] Live-action, plain and quiet Japanese feature film shot on 35mm negative film: soft low contrast, slightly lifted blacks, restrained natural colour, neutral clean whites, cool blue-green shadows, deep bluish-green foliage. Soft white mid-afternoon summer sunlight, silver-grey roof tiles, pale humid haze in the distance. A static high-angle wide shot looking obliquely down over old Japanese tiled rooftops with a narrow stone-paved lane between them. The tiny orange cat sprints at full gallop at very fast speed along the lane away from the camera, all the way to the far end of the lane, growing smaller and smaller until it disappears in the bright distance. The camera stays completely static.
 
 overall_soundscape: Wind high above the roofs.
 
