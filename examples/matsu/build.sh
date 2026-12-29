@@ -12,6 +12,7 @@ else   # 構図が変わると灯籠や猫の位置も変わるので、合成�
   ffmpeg -v error -y -i "$dir/wait.mp4" -vf 'setpts=PTS*1.62,fps=24' -frames:v 336 -an -crf 12 "$W/wait-comp.mp4"
   echo '[]' >"$W/lights.json"
 fi
+python3 run.py "$dir/side.mp4" "$W/run-comp.mp4"
 python3 edit.py "$dir" "$W"
 # 京都の足音は CC BY-SA 3.0、-pd は全部 Public Domain Mark。2 本を同時に作る
 mix() {

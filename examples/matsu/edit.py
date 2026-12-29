@@ -7,9 +7,9 @@ SH="crop=w=iw*0.93:h=ih*0.93:x='(iw-ow)/2*(1+0.55*sin(n*2.3)+0.4*sin(n*3.7))':y=
 CUTS=[('a','veranda',0,209,1,"curves=all='0/0.015 0.1/0.125 0.5/0.52 1/0.98'"),
 ('b','chime',0,106,1,'eq=saturation=.8'),
 ('gate','gate',.9,43,1,''),
-('side','side',.3,30,1.4,''),
+('side','run-comp',0,30,1,''),
 ('paw1','paws-a',.5,17,1,SH+',eq=gamma=1.2'),
-('bird','roofs',.35,62,1.3,''),
+('bird','roofs',.4,74,1,''),
 ('paw2','paws-b',.8,12,1,SH+',eq=gamma=1.2'),
 ('leap','leap',.95,32,1,''),
 ('stairs','stairs',.1,56,1.2,'eq=gamma=1.15'),
@@ -21,7 +21,7 @@ CUTS=[('a','veranda',0,209,1,"curves=all='0/0.015 0.1/0.125 0.5/0.52 1/0.98'"),
 ps=[];t=0;TL={}
 for i,(n,src,s,fr,sp,vf) in enumerate(CUTS):
     o=C/f'{i+1:02d}.mov'; TL[n]=round(t/24,4); t+=fr
-    inp=['-ss',str(s),'-i',str(W/'wait-comp.mp4' if 'wait-comp' in src else T/f'{src}.mp4')] if src else ['-f','lavfi','-i','color=black:s=864x480:r=24']
+    inp=['-ss',str(s),'-i',str((W if src.endswith('-comp') else T)/f'{src}.mp4')] if src else ['-f','lavfi','-i','color=black:s=864x480:r=24']
     f=','.join(x for x in ([f'setpts=PTS/{sp}'] if sp!=1 else [])+[vf] if x) or 'null'
     ps.append((o,fr,subprocess.Popen(['ffmpeg','-nostdin','-v','error','-y',*inp,'-vf',f,'-frames:v',str(fr),'-an','-r','24','-c:v','libx264','-crf','14','-preset','fast','-pix_fmt','yuv420p',str(o)])))
 TL['end']=t/24
