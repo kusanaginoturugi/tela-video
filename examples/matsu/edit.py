@@ -17,7 +17,7 @@ CUTS=[('a','veranda',0,209,1,"curves=all='0/0.015 0.1/0.125 0.5/0.52 1/0.98'"),
 ('e','wait-comp',0,336,1,''),
 ('f','ears',0,140,1,'eq=gamma=.78:saturation=.8,colorbalance=bh=-.08:rs=.02'),
 ('blk',None,0,17,1,''),
-('g','home',2.7,144,.667,'minterpolate=fps=24:mi_mode=blend,tpad=stop_mode=clone:stop_duration=3,eq=gamma=1.3,fade=t=in:d=0.5,fade=t=out:st=5.0:d=1')]
+('g','home',2.8,144,.667,'minterpolate=fps=24:mi_mode=blend,tpad=stop_mode=clone:stop_duration=3,eq=gamma=1.5,fade=t=in:d=0.5,fade=t=out:st=5.0:d=1')]
 ps=[];t=0;TL={}
 for i,(n,src,s,fr,sp,vf) in enumerate(CUTS):
     o=C/f'{i+1:02d}.mov'; TL[n]=round(t/24,4); t+=fr

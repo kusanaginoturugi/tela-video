@@ -3,6 +3,7 @@
 #   ./setup.sh            本体と重みを入れる
 #   ./setup.sh --verify   入っている重みの SHA-256 も全部計算し直す（数分かかる）
 #   ./setup.sh --engine   本体だけ
+#   ./setup.sh --upscaler フル HD 化に使う RelayVSR の重み（約 5.3GB）も入れる
 set -eu
 cd "$(dirname "$0")"
 VERSION=0.5.25
@@ -10,7 +11,7 @@ PREFIX="${TELA_PREFIX:-$HOME/.local/opt/tela-$VERSION}"
 BIN="${TELA_BIN_DIR:-$HOME/.local/bin}"
 MODELS="${TELA_MODELS:-$HOME/.tela/models}"
 MODE="${1:-}"
-case "$MODE" in ''|--verify|--engine) ;; *) sed -n '2,5p' "$0"; exit 2 ;; esac
+case "$MODE" in ''|--verify|--engine|--upscaler) ;; *) sed -n '2,6p' "$0"; exit 2 ;; esac
 
 ./check.sh || { echo '上の NG を直してからやり直す' >&2; exit 1; }
 
@@ -32,7 +33,9 @@ if [ -e "$BIN/tela" ] && [ ! -L "$BIN/tela" ]; then echo "$BIN/tela は別のフ
 else ln -sfn "$PREFIX/bin/tela" "$BIN/tela"; fi
 [ "$MODE" = --engine ] && exit 0
 
-grep -v '^#' models.tsv | while IFS='	' read -r path size sha url; do
+lists=models.tsv; [ "$MODE" = --upscaler ] && lists="models.tsv models-upscaler.tsv"
+# shellcheck disable=SC2086
+cat $lists | grep -v '^#' | while IFS='	' read -r path size sha url; do
   f="$MODELS/$path"; mkdir -p "$(dirname "$f")"
   if [ "$(stat -c %s "$f" 2>/dev/null)" = "$size" ]; then
     if [ "$MODE" = --verify ]; then echo "$sha  $f" | sha256sum -c -; else echo "重み: 導入済み $path"; fi

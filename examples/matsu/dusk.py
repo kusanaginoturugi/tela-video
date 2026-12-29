@@ -106,7 +106,7 @@ for f in range(round(a.seconds * FPS)):
         if u > 0:
             img = img + layer * min(1, u / .9) ** 1.5 * (1 + .10 * np.sin(fq[k] * t * 2 + ph[k]).mean() + .35 * np.exp(-u * 3) * np.sin(u * 25))
     img = img + towni * np.clip((t - on) / .4, 0, 1)[..., None]
-    o = np.clip(img, 0, 1) ** (1 / 2.2) + blur(rng.normal(0, 1, (H, W)), .6)[..., None] * .014
+    o = np.clip(img, 0, 1) ** (1 / 2.2) + blur(rng.normal(0, 1, (H, W)), .6)[..., None] * .004   # 縞が出ない程度の粒。強いと hd.sh の拡大で雲のようなムラになる
     p.stdin.write((np.clip(o, 0, 1) * 255 + .5).astype(np.uint8).tobytes())
 p.stdin.close()
 raise SystemExit(p.wait())
