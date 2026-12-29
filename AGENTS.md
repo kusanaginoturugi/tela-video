@@ -11,7 +11,7 @@
 5. `./gen.sh prompts/cat.txt`
 6. `ffprobe` で映像と音声の両方があるか確かめ、コマを画像に書き出して**自分の目で見る**。終了コード 0 だけで成功と言わない
 
-作例は `examples/matsu/README.md` を見る。
+作例は `examples/matsu/README.md` を見る。世界に公開する動画は、H3 ではなく LTX-2.5 の `examples/matsu-ltx/README.md` で作る。H3 の生成物は画像 1 枚でもリポジトリに入れない。
 
 ## 守ること
 

@@ -14,10 +14,13 @@ from scipy import ndimage as nd
 ap = argparse.ArgumentParser()
 ap.add_argument('take'); ap.add_argument('out'); ap.add_argument('lights')
 ap.add_argument('--cat', default='195,355,300,455', help='猫を囲む矩形')
+ap.add_argument('--cat-orange', action='store_true', help='矩形の中の茶色い毛の所だけを猫とみなす。石畳に四角い跡が残るときに使う')
 ap.add_argument('--town', default='195,275', help='遠くの町が写っている高さの範囲')
 ap.add_argument('--seconds', type=float, default=14)
 a = ap.parse_args()
-W, H, FPS = 864, 480, 24
+FPS = 24
+W, H = map(int, subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=width,height',
+                                '-of', 'csv=p=0', a.take], capture_output=True, text=True, check=True).stdout.strip().strip(',').split(','))
 rng = np.random.default_rng(5)
 
 raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', a.take, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
@@ -71,6 +74,11 @@ U = U + D * np.array([.006, .009, .018])
 U = U * (1 - .45 * np.clip((t0 + 10 - yy) / 40, 0, 1) * (1 - win))[..., None]   # 空をもう一段落とす
 edge = lambda v, lo, hi: np.clip((v - lo) / 14, 0, 1) * np.clip((hi - v) / 14, 0, 1)
 cat = (edge(xx, x0, x1) * np.clip((yy - y0) / 14, 0, 1))[..., None]
+if a.cat_orange:
+    fur = nd.binary_opening(catbox & (D[..., 0] > 2.2 * D[..., 2]) & (D[..., 0] > .02), iterations=1)
+    lab, n = nd.label(nd.binary_closing(fur, iterations=4))
+    if n: fur = nd.binary_fill_holes(lab == 1 + np.argmax(nd.sum(fur, lab, range(1, n + 1))))
+    cat = blur(nd.binary_dilation(fur, iterations=2), 2.5)[..., None]
 U = U * (1 - cat) + D * np.array([.050, .050, .070]) * cat
 
 tl, tn = nd.label(nd.binary_dilation(town, iterations=1))
